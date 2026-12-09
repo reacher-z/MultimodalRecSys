@@ -124,6 +124,7 @@ A curated list of awesome multimodal recommendation resources (***code first***:
 - [DeepStyle: Learning User Preferences for Visual Recommendation](https://dl.acm.org/doi/10.1145/3077136.3080658) -Qiang Liu, Shu Wu, Liang Wang. **SIGIR, Aug 2017** | [`[pdf]`](http://shuwu.name/sw/DeepStyle.pdf)
 - [Where to Go Next for Recommender Systems? ID-vs. Modality-based recommender models revisited](https://dl.acm.org/doi/abs/10.1145/3539618.3591932) -Zheng Yuan, Fajie Yuan, Yu Song. **SIGIR, July 2023** | [`[pdf]`](https://arxiv.org/pdf/2303.13835.pdf)  [`[code]`](https://github.com/westlake-repl/IDvs.MoRec)
 - [Exploring Adapter-based Transfer Learning for Recommender Systems: Empirical Studies and Practical Insights](https://dl.acm.org/doi/10.1145/3616855.3635805) -Junchen Fu, Fajie Yuan, Yu Song. **WSDM, March 2024** | [`[pdf]`](https://arxiv.org/pdf/2305.15036.pdf)  [`[code]`](https://github.com/westlake-repl/Adapter4Rec)
+- [CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA](https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27) - Yutao Chen, Yuxuan Zhang, Zhongrui Huang, Zhenyao Luo, Jinpeng Chen. **KSEM, Aug 2021** | [Preprint](https://arxiv.org/abs/2104.06885)
 
 
 
